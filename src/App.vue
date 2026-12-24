@@ -439,7 +439,7 @@ function connectAudioToVisualizer(track) {
             margin-bottom: 10px;
         }
             .logo-img {
-            margin-top: 25px;
+            margin-top: 15px;
             height: inherit;
             max-width: 420px;
             transform: filter 0.5s ease;
