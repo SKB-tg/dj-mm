@@ -436,7 +436,7 @@ function connectAudioToVisualizer(track) {
             position: relative;
             display: inline-block;
             height: inherit;
-            margin-bottom: 20px;
+            margin-bottom: 10px;
         }
             .logo-img {
             margin-top: 25px;
@@ -447,7 +447,7 @@ function connectAudioToVisualizer(track) {
 
         .limg {
             position: absolute;
-            top: 25px;
+            top: 15px;
             width: 420px;
             height: 420px;
             background: #00ff03;
