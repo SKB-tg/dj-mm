@@ -457,7 +457,7 @@ function connectAudioToVisualizer(track) {
 
         .cat-eyes {
             position: absolute;
-            top: 0; left: 0;
+            top: 10; left: 0;
             width: 100%; height: 100%;
             pointer-events: none;
         }
