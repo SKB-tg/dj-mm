@@ -16,7 +16,7 @@
               textShadow: '0 0 10px rgba(255,255,255,0.2)'
             }"
           >Добро пожаловать на сайт авторской электронной музыки!
-            (SKB&DJ_MurrMyau,<a> https://soundcloud.com/skb-394490058</a>)
+            (SKB&DJ_MurrMyau,<a :href="url_soundcloud" target="_blank" rel="noopener noreferrer"></a>)
    Здесь так же вы найдёте лучшие треки из разных вселенных.
     Наслаждайтесь звуком, визуальными эффектами и плавным интерфейсом
     Совет от DJ MurrMyau - для получения максимального удовольствия
@@ -48,7 +48,7 @@ import { ref, onMounted, onUnmounted, nextTick, watch } from 'vue'
 const props = defineProps({
   modelValue: Boolean // v-model
 })
-
+const url_soundcloud = ref("https://soundcloud.com/skb-394490058")
 const emit = defineEmits(['update:modelValue'])
 
 const textContainer = ref(null)
