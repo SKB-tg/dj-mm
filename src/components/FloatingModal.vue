@@ -50,7 +50,7 @@ const props = defineProps({
   modelValue: Boolean // v-model
 })
 const url_soundcloud = ref("https://soundcloud.com/skb-394490058")
-const url_youtube = ref("https://soundcloud.com/skb-394490058")
+const url_youtube = ref("https://www.youtube.com/@musical_visualization")
 const emit = defineEmits(['update:modelValue'])
 
 const textContainer = ref(null)
